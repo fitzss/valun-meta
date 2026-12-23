@@ -1,0 +1,16 @@
+{
+  "name": "@valun/meta-fetch",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-address Valun Meta Fetch SDK above x402 V2, MPP, and stateless MCP 2026-07-28",
+  "exports": {
+    ".": "./sdk/meta_fetch.mjs"
+  },
+  "scripts": {
+    "test": "node --test --test-isolation=none sdk/test_meta_fetch.mjs"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

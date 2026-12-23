@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valun-meta-daemon"
+version = "0.1.0"
+description = "Zero-address clearing, credit, and spend-physics daemon above x402 V2, MPP, AP2 v0.2, and stateless MCP 2026-07-28"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "valun-core==1.2.1",
+]
+
+[project.scripts]
+valun-meta = "cli.valun_meta:main"
+
+[tool.setuptools.packages.find]
+include = ["daemon*", "adapters*", "cli*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
